@@ -1,0 +1,547 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Carpenters//Duty//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Carpenters duty (Abel)
+BEGIN:VTIMEZONE
+TZID:Asia/Singapore
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:SGT
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:duty-abel-20261208@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20261208T110000
+DTEND;TZID=Asia/Singapore:20261208T120000
+SUMMARY:Showroom duty Oxley (covering Jayven)
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20261214@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20261214T110000
+DTEND;TZID=Asia/Singapore:20261214T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20261220@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20261220T110000
+DTEND;TZID=Asia/Singapore:20261220T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20261226@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20261226T110000
+DTEND;TZID=Asia/Singapore:20261226T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20261231@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20261231T110000
+DTEND;TZID=Asia/Singapore:20261231T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270105@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270105T110000
+DTEND;TZID=Asia/Singapore:20270105T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270110@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270110T110000
+DTEND;TZID=Asia/Singapore:20270110T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270116@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270116T110000
+DTEND;TZID=Asia/Singapore:20270116T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270122@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270122T110000
+DTEND;TZID=Asia/Singapore:20270122T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270127@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270127T110000
+DTEND;TZID=Asia/Singapore:20270127T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270201@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270201T110000
+DTEND;TZID=Asia/Singapore:20270201T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270207@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270207T110000
+DTEND;TZID=Asia/Singapore:20270207T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270213@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270213T110000
+DTEND;TZID=Asia/Singapore:20270213T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270218@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270218T110000
+DTEND;TZID=Asia/Singapore:20270218T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270223@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270223T110000
+DTEND;TZID=Asia/Singapore:20270223T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270228@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270228T110000
+DTEND;TZID=Asia/Singapore:20270228T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270306@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270306T110000
+DTEND;TZID=Asia/Singapore:20270306T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270312@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270312T110000
+DTEND;TZID=Asia/Singapore:20270312T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270317@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270317T110000
+DTEND;TZID=Asia/Singapore:20270317T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270322@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270322T110000
+DTEND;TZID=Asia/Singapore:20270322T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270328@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270328T110000
+DTEND;TZID=Asia/Singapore:20270328T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270403@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270403T110000
+DTEND;TZID=Asia/Singapore:20270403T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270408@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270408T110000
+DTEND;TZID=Asia/Singapore:20270408T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270413@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270413T110000
+DTEND;TZID=Asia/Singapore:20270413T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270418@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270418T110000
+DTEND;TZID=Asia/Singapore:20270418T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270424@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270424T110000
+DTEND;TZID=Asia/Singapore:20270424T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270430@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270430T110000
+DTEND;TZID=Asia/Singapore:20270430T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270505@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270505T110000
+DTEND;TZID=Asia/Singapore:20270505T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270510@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270510T110000
+DTEND;TZID=Asia/Singapore:20270510T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270516@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270516T110000
+DTEND;TZID=Asia/Singapore:20270516T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270522@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270522T110000
+DTEND;TZID=Asia/Singapore:20270522T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270527@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270527T110000
+DTEND;TZID=Asia/Singapore:20270527T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270601@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270601T110000
+DTEND;TZID=Asia/Singapore:20270601T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270606@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270606T110000
+DTEND;TZID=Asia/Singapore:20270606T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270612@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270612T110000
+DTEND;TZID=Asia/Singapore:20270612T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270618@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270618T110000
+DTEND;TZID=Asia/Singapore:20270618T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270623@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270623T110000
+DTEND;TZID=Asia/Singapore:20270623T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:duty-abel-20270628@carpenters.com.sg
+DTSTAMP:20261207T105137Z
+DTSTART;TZID=Asia/Singapore:20270628T110000
+DTEND;TZID=Asia/Singapore:20270628T120000
+SUMMARY:Showroom duty Oxley
+LOCATION:Carpenters Oxley\, 62 Ubi Road 1 #01-01 Oxley Bizhub 2
+DESCRIPTION:Duty from 11:00. Swaps change the roster: ask Isabel for an updated file.
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Duty at 11:00
+END:VALARM
+END:VEVENT
+END:VCALENDAR

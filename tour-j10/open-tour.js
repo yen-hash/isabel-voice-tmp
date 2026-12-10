@@ -7,7 +7,7 @@
   try{
     const raw=Uint8Array.from(atob(keyString.replace(/-/g,'+').replace(/_/g,'/')+'='),char=>char.charCodeAt(0));
     const key=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
-    const response=await fetch('/tour.bin',{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});
+    const response=await fetch('tour.bin',{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});
     if(!response.ok)throw new Error('Unable to load tour');
     const payload=new Uint8Array(await response.arrayBuffer());
     const data=await crypto.subtle.decrypt({name:'AES-GCM',iv:payload.slice(0,12)},key,payload.slice(12));
